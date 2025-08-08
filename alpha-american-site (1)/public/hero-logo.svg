@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80">
+  <rect width="200" height="80" rx="12" fill="#0B2239" />
+  <path d="M50 55 L65 25 L70 25 L85 55 L78 55 L67.5 35 L57 55 Z" fill="#C61F2C"/>
+  <text x="95" y="50" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">Alpha American</text>
+</svg>

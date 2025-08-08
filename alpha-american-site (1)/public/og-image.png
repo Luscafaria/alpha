@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
+  <rect width="1200" height="630" fill="#0B2239"/>
+  <text x="60" y="160" font-size="72" fill="#ffffff" font-family="Arial, Helvetica, sans-serif">Alpha American Company Corporation</text>
+  <text x="60" y="240" font-size="36" fill="#ffffff" font-family="Arial, Helvetica, sans-serif">Excellence in Home Maintenance & Remodeling</text>
+  <rect x="60" y="280" width="1080" height="2" fill="#C61F2C"/>
+</svg>
